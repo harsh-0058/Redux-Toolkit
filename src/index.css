@@ -1,0 +1,33 @@
+.div1{
+    padding-top: 20px;
+    text-align: center;
+    height: 700px;
+    width: 1300px;
+    border-radius: 30px;
+    background-color: darkcyan;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.input{
+    height: 40px;
+    width: 500px;
+    border-radius: 10px;
+}
+.btn1{
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+    color: white;
+    background-color: rgb(61, 107, 248);
+}
+.btn2{
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+    color: white;
+    background-color: rgb(247, 79, 79);
+}
+
